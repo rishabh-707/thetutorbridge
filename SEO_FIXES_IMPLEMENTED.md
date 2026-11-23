@@ -14,11 +14,6 @@
 - **After:** 118 chars - "Expert study tips, career guidance & academic advice for students. STEM education, college prep & learning strategies."
 - **Impact:** ✅ 78 chars saved, no truncation in SERPs
 
-**Fraction Converter** (`app/fraction-to-decimal/layout.tsx`)
-- **Before:** 180+ chars - "Convert fractions to decimals with step-by-step explanations. Get detailed solutions for 200+ popular fractions including 1/2, 1/3, 3/4, and more. Free math help for students."
-- **After:** 108 chars - "Convert 200+ fractions to decimals with step-by-step solutions. Free math help including 1/2, 1/3, 3/4 & more."
-- **Impact:** ✅ 72+ chars saved, clearer value proposition
-
 **Calculators Landing** (`app/calculators/layout.tsx`)
 - **Before:** 157 chars - "Free online calculators for students and professionals. Calculate GPA, grades, SIP returns, EMI, percentages, time conversions, and more educational tools."
 - **After:** 112 chars - "Free online calculators for students. Calculate GPA, grades, EMI, SIP returns, percentages & more educational tools."
@@ -186,7 +181,6 @@ During the audit, we discovered several areas already excellently implemented:
 - `app/layout.tsx` - Root layout meta description
 - `app/blog/layout.tsx` - Blog meta description
 - `app/calculators/layout.tsx` - Calculators meta description
-- `app/fraction-to-decimal/layout.tsx` - Fractions meta description
 - `components/footer.tsx` - Social links nofollow removal
 
 **Added Files:**

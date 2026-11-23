@@ -29,15 +29,10 @@
 In Google Search Console, use **URL Inspection** tool for these:
 
 - [ ] https://www.thetutorbridge.com
-- [ ] https://www.thetutorbridge.com/word-problems
-- [ ] https://www.thetutorbridge.com/formulas
-- [ ] https://www.thetutorbridge.com/geometry
-- [ ] https://www.thetutorbridge.com/convert
-- [ ] https://www.thetutorbridge.com/percentage
-- [ ] https://www.thetutorbridge.com/solve
-- [ ] https://www.thetutorbridge.com/fraction-to-decimal
 - [ ] https://www.thetutorbridge.com/calculators
+- [ ] https://www.thetutorbridge.com/tools
 - [ ] https://www.thetutorbridge.com/blog
+- [ ] https://www.thetutorbridge.com/roadmap
 
 **How:** Paste URL → Click "Request Indexing" → Wait 1-2 min → Next URL
 

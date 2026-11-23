@@ -1052,7 +1052,7 @@ Absolutely. Platforms like Revolution Prep specialize in SAT/ACT prep with prove
 
 **Q: Which platform is best for math tutoring?**
 
-For specialized math tutoring, **Learner.com** offers the best experience. For budget-friendly math help, combine free [calculators](/calculators) and [times tables practice](/times-tables) with affordable platforms like TutorEye.
+For specialized math tutoring, **Learner.com** offers the best experience. For budget-friendly math help, combine free [calculators](/calculators) with affordable platforms like TutorEye.
 
 **Q: What's the best platform for learning languages?**
 

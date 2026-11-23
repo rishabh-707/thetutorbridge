@@ -1,12 +1,5 @@
 import { MetadataRoute } from 'next';
 import { getAllBlogPosts } from '@/lib/markdown-blog';
-import { getAllEquationSlugs } from '@/lib/equations-data';
-import { getAllFractionSlugs } from '@/lib/fractions-data';
-import { getAllPercentageSlugs } from '@/lib/percentage-data';
-import { getAllConversionSlugs } from '@/lib/conversions-data';
-import { getAllGeometrySlugs } from '@/lib/geometry-data';
-import { getAllFormulaSlugs } from '@/lib/formulas-data';
-import { getAllWordProblemSlugs } from '@/lib/word-problems-data';
 
 // Revalidate sitemap every 60 seconds to pick up new blog posts automatically
 export const revalidate = 60;
@@ -306,20 +299,6 @@ const brainGamesSlugs = [
   'mental-math-grade-8',
 ];
 
-// Times tables slugs
-const timesTablesSlugs = [
-  '2-times-table',
-  '3-times-table',
-  '4-times-table',
-  '5-times-table',
-  '6-times-table',
-  '7-times-table',
-  '8-times-table',
-  '9-times-table',
-  '10-times-table',
-  '11-times-table',
-  '12-times-table',
-];
 
 // Class 6 science chapters
 const class6ScienceChapters = [
@@ -371,16 +350,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/roadmap',
     '/study-resources',
     '/study-resources/work-in-progress',
-    '/solve',
-    '/fraction-to-decimal',
-    '/percentage',
-    '/convert',
-    '/geometry',
-    '/formulas',
-    '/word-problems',
     '/tools',
     '/brain-games',
-    '/times-tables',
     '/marketing',
     '/marketing/ai-marketing-tools',
     '/marketing/best-keyword-research-tools',
@@ -421,9 +392,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // Brain games pages
   const brainGamesPages = brainGamesSlugs.map(slug => entry(`/brain-games/${slug}`));
-
-  // Times tables pages
-  const timesTablesPages = timesTablesSlugs.map(slug => entry(`/times-tables/${slug}`));
 
   // Study resources - class pages
   const classPages = ['class-6', 'class-7', 'class-8', 'class-9', 'class-10', 'class-11', 'class-12'];
@@ -467,27 +435,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // Silent fail
   }
 
-  // Equation solver pages
-  const equationPages = getAllEquationSlugs().map(slug => entry(`/solve/${slug}`));
-
-  // Fraction to decimal pages
-  const fractionPages = getAllFractionSlugs().map(slug => entry(`/fraction-to-decimal/${slug}`));
-
-  // Percentage pages
-  const percentagePages = getAllPercentageSlugs().map(slug => entry(`/percentage/${slug}`));
-
-  // Conversion pages
-  const conversionPages = getAllConversionSlugs().map(slug => entry(`/convert/${slug}`));
-
-  // Geometry pages
-  const geometryPages = getAllGeometrySlugs().map(slug => entry(`/geometry/${slug}`));
-
-  // Formula pages
-  const formulaPages = getAllFormulaSlugs().map(slug => entry(`/formulas/${slug}`));
-
-  // Word problem pages
-  const wordProblemPages = getAllWordProblemSlugs().map(slug => entry(`/word-problems/${slug}`));
-
   // Combine all pages
   return [
     ...staticPages,
@@ -496,18 +443,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...roadmapPages,
     ...toolPages,
     ...brainGamesPages,
-    ...timesTablesPages,
     ...classMainPages,
     ...class6SubjectPages,
     ...class6SciencePages,
     ...class7to10SubjectPages,
     ...class11to12SubjectPages,
-    ...equationPages,
-    ...fractionPages,
-    ...percentagePages,
-    ...conversionPages,
-    ...geometryPages,
-    ...formulaPages,
-    ...wordProblemPages,
   ];
 }

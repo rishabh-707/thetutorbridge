@@ -88,9 +88,6 @@ export const metadata: Metadata = {
 // Static assets: 1 year cache
 '/static/*', '/_next/static/*': max-age=31536000
 
-// Calculator pages: 1 hour cache
-'/percentage/*', '/solve/*', '/fraction-to-decimal/*': max-age=3600
-
 // Sitemap: 1 minute cache
 '/sitemap.xml': max-age=60
 ```
@@ -99,9 +96,9 @@ export const metadata: Metadata = {
 
 ### ✅ Perfect Implementation
 ```
-✓ /percentage/15-percent-of-120
-✓ /solve/x-plus-5-equals-10
-✓ /fraction-to-decimal/3-4
+✓ /calculators/percentage-calculator
+✓ /tools/timer
+✓ /blog/article-title
 
 ✗ /page?id=123&calc=percentage (BAD)
 ✗ /p/xyz123 (BAD)
@@ -117,10 +114,10 @@ export const metadata: Metadata = {
 
 ### ✅ Current Implementation
 ```typescript
-// Related calculations section
-{data.relatedCalculations.map((slug) => (
-  <Link href={`/percentage/${slug}`}>
-    What is X% of Y?
+// Related calculators section
+{relatedCalculators.map((calc) => (
+  <Link href={`/calculators/${calc.slug}`}>
+    {calc.name}
   </Link>
 ))}
 ```
@@ -139,9 +136,9 @@ export const metadata: Metadata = {
 <h2>Major sections</h2>
 <h3>Subsections</h3>
 
-// Example from percentage pages:
-<h1>What is 15% of 120?</h1>
-<h2>Step-by-Step Solution</h2>
+// Example from calculator pages:
+<h1>Percentage Calculator</h1>
+<h2>How to Calculate Percentages</h2>
 <h2>Real-World Examples</h2>
 <h2>Why Learn Percentage Calculations?</h2>
 ```
@@ -253,7 +250,7 @@ Disallow: /api
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: 'https://www.thetutorbridge.com/percentage/15-percent-of-120',
+      url: 'https://www.thetutorbridge.com/calculators/percentage-calculator',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
@@ -267,9 +264,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 ### ✅ Already Implemented
 ```typescript
 openGraph: {
-  title: 'What is 15% of 120?',
-  description: 'The answer is 18...',
-  url: 'https://www.thetutorbridge.com/percentage/15-percent-of-120',
+  title: 'Percentage Calculator',
+  description: 'Free online percentage calculator...',
+  url: 'https://www.thetutorbridge.com/calculators/percentage-calculator',
   siteName: 'The Tutor Bridge',
   images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   type: 'article',
@@ -340,9 +337,9 @@ headers: [
 <nav className="flex items-center space-x-2">
   <Link href="/">Home</Link>
   <span>/</span>
-  <Link href="/percentage">Percentage Calculator</Link>
+  <Link href="/calculators">Calculators</Link>
   <span>/</span>
-  <span>15% of 120</span>
+  <span>Percentage Calculator</span>
 </nav>
 ```
 

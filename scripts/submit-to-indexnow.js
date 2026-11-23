@@ -21,15 +21,10 @@ const SITEMAP_URL = `${SITE_URL}/sitemap.xml`;
 // You can also manually list your most important pages here
 const PRIORITY_URLS = [
   `${SITE_URL}`,
-  `${SITE_URL}/word-problems`,
-  `${SITE_URL}/formulas`,
-  `${SITE_URL}/geometry`,
-  `${SITE_URL}/convert`,
-  `${SITE_URL}/percentage`,
-  `${SITE_URL}/solve`,
-  `${SITE_URL}/fraction-to-decimal`,
   `${SITE_URL}/calculators`,
+  `${SITE_URL}/tools`,
   `${SITE_URL}/blog`,
+  `${SITE_URL}/roadmap`,
 ];
 
 /**

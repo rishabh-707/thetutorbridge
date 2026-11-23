@@ -17,16 +17,11 @@
 Google allows you to manually request indexing for individual URLs. Do this for your most important pages:
 
 ### Top Priority Pages to Submit Manually:
-1. https://www.thetutorbridge.com/word-problems
-2. https://www.thetutorbridge.com/formulas
-3. https://www.thetutorbridge.com/geometry
-4. https://www.thetutorbridge.com/convert
-5. https://www.thetutorbridge.com/percentage
-6. https://www.thetutorbridge.com/solve
-7. https://www.thetutorbridge.com/fraction-to-decimal
-8. https://www.thetutorbridge.com/calculators
-9. https://www.thetutorbridge.com (homepage)
-10. https://www.thetutorbridge.com/blog
+1. https://www.thetutorbridge.com (homepage)
+2. https://www.thetutorbridge.com/calculators
+3. https://www.thetutorbridge.com/tools
+4. https://www.thetutorbridge.com/blog
+5. https://www.thetutorbridge.com/roadmap
 
 **How to Request Indexing:**
 1. In Google Search Console, go to **URL Inspection** tool
@@ -60,16 +55,15 @@ Google allows you to manually request indexing for individual URLs. Do this for 
 **Why this works:** Google crawls your site faster when pages are well-linked.
 
 ### Add "Related Content" to Every Page:
-- Link word problems to related formulas
-- Link formulas to related geometry problems
-- Link calculators to related word problems
+- Link calculators to related tools
+- Link blog posts to related calculators
 - Cross-link between categories
 
 **Example:**
-On a geometry page, add:
-- "Related: [Area of Triangle Word Problem]"
-- "Related: [Area Formula Reference]"
-- "Related: [Triangle Calculator]"
+On a calculator page, add:
+- "Related: [Similar Calculator]"
+- "Related: [Related Blog Post]"
+- "Related: [Related Tool]"
 
 ---
 
