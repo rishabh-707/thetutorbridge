@@ -273,6 +273,9 @@ Ensuring adequate sleep and rest for optimal learning.
 - Maintain work-life balance
 - Stay motivated
 
+### 11. Build a Notion Study Dashboard
+A study dashboard can bring your sessions and goals together in one place. Students who use Notion can add [free Notion widgets](https://www.notion4teachers.com/notion-widgets) to a page, including Pomodoro timers, calendars, and progress trackers, to keep study blocks visible and track consistency.
+
 ## Conclusion
 
 Effective studying isn't about spending more time—it's about using the right techniques. By implementing these proven methods, you can study smarter, not harder, and achieve better results with less stress.
