@@ -60,7 +60,7 @@ ChatGPT remains the most widely used AI assistant on the planet, with over 900 m
 - Web browsing and real-time information
 - DALL-E image generation built-in
 - Code interpreter for data analysis
-- Custom GPTs marketplace
+- Custom GPTs marketplace (see also [AI Agent Marketplace](https://theaiagentmarketplace.ai/) for discovering agents across platforms)
 - Memory across conversations
 - Voice mode for natural conversations
 
