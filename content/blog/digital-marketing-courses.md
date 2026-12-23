@@ -45,7 +45,7 @@ Harvard Business School Online offers a **Digital Marketing Strategy** course de
 
 ### **Key Highlights**
 
-- Covers **data-driven marketing strategies** and marketing frameworks like RACE (Reach, Act, Convert, Engage) and AARRR (Acquisition, Activation, Retention, Revenue, Referral).
+- Covers **[data-driven marketing strategies](https://www.growthcentr.com/)** and marketing frameworks like RACE (Reach, Act, Convert, Engage) and AARRR (Acquisition, Activation, Retention, Revenue, Referral).
 - Focuses on **customer engagement, branding, and online advertising.**
 - Includes **real-world case studies** from top brands and businesses.
 
